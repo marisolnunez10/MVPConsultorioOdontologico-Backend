@@ -13,9 +13,13 @@ Permite gestionar pacientes, odontólogos, turnos, y la atención del consultori
 ## Estructura del proyecto
 
 Controllers/ -> Endpoints de la API
+
 Dtos/ -> Objetos de transferencia de datos
+
 Models/ -> Entidades de la base de datos
+
 Repositories/ -> Acceso a datos
+
 Services/ -> Lógica de negocio
 
 ## Cómo correrlo
