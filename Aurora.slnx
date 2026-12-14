@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Aurora.API/Aurora.API.csproj" />
+  <Project Path="Aurora.Application/Aurora.Application.csproj" />
+  <Project Path="Aurora.Domain/Aurora.Domain.csproj" />
+  <Project Path="Aurora.Infrastructure/Aurora.Infrastructure.csproj" />
+</Solution>
