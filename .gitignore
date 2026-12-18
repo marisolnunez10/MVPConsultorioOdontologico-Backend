@@ -489,3 +489,5 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+Aurora.API/appsettings.Development.json
